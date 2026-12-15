@@ -394,7 +394,7 @@ Apache 2 licensed. See [LICENSE](LICENSE) for details.
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.13 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6 |
 
@@ -409,7 +409,7 @@ No resources.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_event"></a> [event](#input\_event) | Type of event that will trigger the flow-ci job | `string` | n/a | yes |
 | <a name="input_repo_name"></a> [repo\_name](#input\_repo\_name) | Name of the CodeCommit repository | `string` | n/a | yes |
 | <a name="input_artifacts"></a> [artifacts](#input\_artifacts) | Map defining an artifacts object for the CodeBuild job | `map(string)` | `{}` | no |
@@ -433,7 +433,7 @@ No resources.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_branch"></a> [branch](#output\_branch) | Outputs from the branch module |
 | <a name="output_review"></a> [review](#output\_review) | Outputs from the review module |
 | <a name="output_schedule"></a> [schedule](#output\_schedule) | Outputs from the schedule module |
